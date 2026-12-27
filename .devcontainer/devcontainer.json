@@ -16,7 +16,6 @@
       "extensions": [
         "dbaeumer.vscode-eslint",
         "esbenp.prettier-vscode",
-        "vitest.explorer",
         "usernamehw.errorlens",
         "mechatroner.rainbow-csv"
       ],
