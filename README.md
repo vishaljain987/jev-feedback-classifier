@@ -14,9 +14,9 @@ so Node.js 26 is already installed.
    to it. You can do this in your personal settings (**Settings > Codespaces**) or in
    the repository (**Settings > Secrets and variables > Codespaces**).
 2. Open a codespace. The secret is available as an environment variable, so no
-   `.env` file is needed. If the codespace was already running when you added or
-   changed the secret, stop and restart it.
-3. Install the dependencies:
+   `.env` file is needed.
+3. Codespace has postCreateCommand to install all the dependencies.
+   Run Install the dependencies if dependencies are added after launching the container:
 
    ```sh
    npm install
